@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kushal Man Singh Dangol — Portfolio</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Kushal Man Singh Dangol</h1>
+        <p>Computer Science &amp; IT Student, International American University</p>
+        <nav aria-label="Primary">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="me.jpg" alt="Portrait photograph of Kushal Man Singh Dangol">
+            <p>
+                I am an undergraduate Computer Science and IT student at International American
+                University, working through coursework in operating systems, cloud computing, and
+                systems administration. Much of my hands on experience comes from Linux based labs,
+                where I have configured firewalls, analyzed system logs, and managed user permissions
+                on Ubuntu, alongside cloud deployments using AWS Academy Learner Lab environments.
+            </p>
+            <p>
+                Outside of coursework I enjoy digging into how operating systems manage memory and
+                processes, and I like documenting what I learn in clear, well organized reports. I am
+                currently building toward a career that blends systems level thinking with practical,
+                real world software and infrastructure work.
+            </p>
+
+            <h3 id="skills">Technical Skills</h3>
+            <dl>
+                <dt>Operating Systems</dt>
+                <dd>Linux (Ubuntu) system administration, user permission management, process and
+                    memory management concepts, UFW firewall configuration, system log analysis.</dd>
+
+                <dt>Cloud Computing</dt>
+                <dd>Amazon Web Services fundamentals, static website hosting via Amazon S3, working
+                    within AWS Academy Learner Lab environments.</dd>
+
+                <dt>Programming</dt>
+                <dd>Shell scripting and command line utilities, foundational work in structured
+                    programming and problem solving.</dd>
+
+                <dt>Tools &amp; Practices</dt>
+                <dd>Git version control basics, technical report writing, screenshot based lab
+                    documentation, structured academic research and citation.</dd>
+            </dl>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <article>
+                <h3>Linux Security Lab: Permissions, Logging &amp; Firewall Configuration</h3>
+                <p>
+                    A hands on systems administration exercise conducted on Ubuntu, covering the
+                    configuration of user and group permissions, review of system logs to identify
+                    unusual activity, and setup of the Uncomplicated Firewall (UFW) to control inbound
+                    and outbound traffic. The work was documented step by step with terminal output
+                    and screenshots.
+                </p>
+                <p>
+                    <a href="https://github.com/kushaldangol/linux-security-lab">View repository on GitHub</a>
+                </p>
+            </article>
+
+            <article>
+                <h3>Static Website Hosting on Amazon S3</h3>
+                <p>
+                    A cloud computing project deploying a static website using Amazon S3 within an AWS
+                    Academy Learner Lab environment. The project covers bucket configuration, public
+                    access settings, and static website hosting endpoints, and reflects on the tradeoffs
+                    of serverless static hosting compared to traditional web servers.
+                </p>
+                <p>
+                    <a href="https://github.com/kushaldangol/s3-static-hosting">View repository on GitHub</a>
+                </p>
+            </article>
+
+            <article>
+                <h3>Shell Utilities Walkthrough</h3>
+                <p>
+                    A collection of terminal exercises covering file handling, process management, disk
+                    utilities, basic networking commands, text processing, and backup operations on
+                    Linux, compiled into a single reference project for common command line workflows.
+                </p>
+                <p>
+                    <a href="https://github.com/kushaldangol/shell-utilities-walkthrough">View repository on GitHub</a>
+                </p>
+            </article>
+
+        </section>
+
+        <section id="contact">
+            <h2>Get In Touch</h2>
+            <p>Feel free to reach out about coursework, collaboration, or opportunities.</p>
+            <form action="#" method="POST">
+                <p>
+                    <label for="name">Name</label><br>
+                    <input type="text" id="name" name="name" required>
+                </p>
+                <p>
+                    <label for="email">Email Address</label><br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+                <p>
+                    <label for="message">Message</label><br>
+                    <textarea id="message" name="message" rows="6" cols="40" required></textarea>
+                </p>
+                <p>
+                    <button type="submit">Send Message</button>
+                </p>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Kushal Man Singh Dangol. International American University.</p>
+    </footer>
+
+</body>
+
+</html>
